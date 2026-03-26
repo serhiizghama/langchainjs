@@ -1,5 +1,14 @@
 # @langchain/community
 
+## 1.1.26
+
+### Patch Changes
+
+- Updated dependencies [[`6933769`](https://github.com/langchain-ai/langchainjs/commit/6933769836fe3cec835588e5f8db9883200865f6), [`5552999`](https://github.com/langchain-ai/langchainjs/commit/555299917c90322e25d7671bad2e20c9b104bad6)]:
+  - @langchain/core@1.1.37
+  - @langchain/openai@1.4.0
+  - @langchain/classic@1.0.26
+
 ## 1.1.25
 
 ### Patch Changes
